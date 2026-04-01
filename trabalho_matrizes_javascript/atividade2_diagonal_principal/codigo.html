@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Atividade</title>
+</head>
+<body>
+<script>
+let matriz = [];
+
+for (let i = 0; i < 3; i++) {
+  matriz[i] = [];
+  for (let j = 0; j < 3; j++) {
+    let valor;
+    do {
+      valor = parseFloat(prompt(`M[${i}][${j}]:`));
+    } while (isNaN(valor));
+    matriz[i][j] = valor;
+  }
+}
+
+let soma = 0;
+for (let i = 0; i < 3; i++) {
+  soma += matriz[i][i];
+}
+
+alert("Soma diagonal: " + soma);
+</script>
+</body>
+</html>

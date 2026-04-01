@@ -1,0 +1,2 @@
+Cria uma matriz 3x3 e soma os números da diagonal principal.
+Mostra o resultado.

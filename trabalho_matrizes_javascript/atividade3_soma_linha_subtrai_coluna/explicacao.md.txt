@@ -1,0 +1,3 @@
+Cria uma matriz 4x5.
+Soma uma linha escolhida e subtrai uma coluna escolhida.
+Mostra o resultado.

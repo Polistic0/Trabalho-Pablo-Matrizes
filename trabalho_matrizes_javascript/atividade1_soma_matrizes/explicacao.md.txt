@@ -1,0 +1,2 @@
+Cria duas matrizes 5x2 e soma os valores de cada posição.
+Mostra o resultado no final.

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Atividade</title>
+</head>
+<body>
+<script>
+let A = [];
+let B = [];
+let C = [];
+
+for (let i = 0; i < 5; i++) {
+  A[i] = [];
+  for (let j = 0; j < 2; j++) {
+    let valor;
+    do {
+      valor = parseFloat(prompt(`A[${i}][${j}]:`));
+    } while (isNaN(valor));
+    A[i][j] = valor;
+  }
+}
+
+for (let i = 0; i < 5; i++) {
+  B[i] = [];
+  for (let j = 0; j < 2; j++) {
+    let valor;
+    do {
+      valor = parseFloat(prompt(`B[${i}][${j}]:`));
+    } while (isNaN(valor));
+    B[i][j] = valor;
+  }
+}
+
+for (let i = 0; i < 5; i++) {
+  C[i] = [];
+  for (let j = 0; j < 2; j++) {
+    C[i][j] = A[i][j] + B[i][j];
+  }
+}
+
+alert("Resultado: " + JSON.stringify(C));
+</script>
+</body>
+</html>
